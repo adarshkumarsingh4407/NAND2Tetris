@@ -1,4 +1,4 @@
-CHIP Computer {
+sCHIP Computer {
     IN reset;
 
     PARTS:
